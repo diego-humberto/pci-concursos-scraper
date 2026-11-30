@@ -6796,5 +6796,38 @@
     "prazo_inscricao": "10/12/2026",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiros-ba-abre-selecao-com-22-vagas-para-agentes-de-saude",
     "url_edital": "javascript:void(0);"
+  },
+  "8ca595a0ec12cbbbdc1634bea12571a5": {
+    "titulo": "Secretaria Municipal de Educação de Quijingue",
+    "estado": "BA",
+    "vagas": "45 vagas",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "diretor, vice-diretor escolar",
+    "prazo_inscricao": "04/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quijingue-ba-abre-selecao-interna-com-45-vagas-para-gestao-escolar",
+    "url_edital": "javascript:void(0);"
+  },
+  "14696009736a65dea89669920151b41a": {
+    "titulo": "Prefeitura de Riachão das Neves",
+    "estado": "BA",
+    "vagas": "117",
+    "salario": "R$ 5.789,60",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "02/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude",
+    "url_edital": "javascript:void(0);"
+  },
+  "298eda97c91055ba59ac7eb3c5abae43": {
+    "titulo": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos",
+    "estado": "AL",
+    "vagas": "1",
+    "salario": "R$ 2.200,00",
+    "escolaridade": "Superior",
+    "cargos": "Pedagogo(a)",
+    "prazo_inscricao": "02 a 09/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-assistencia-social-de-delmiro-gouveia-al-abre-selecao-para-pedagogo",
+    "url_edital": "javascript:void(0);"
   }
 }
