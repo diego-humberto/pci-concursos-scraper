@@ -6851,5 +6851,60 @@
     "prazo_inscricao": "Reaberto até 10/12/2026",
     "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
     "url_edital": "javascript:void(0);"
+  },
+  "4c53dd16c21d894d0f9486de01f599c0": {
+    "titulo": "DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte",
+    "estado": "RN",
+    "vagas": "10",
+    "salario": "R$ 32.379,22",
+    "escolaridade": "Superior",
+    "cargos": "Defensor Público Substituto",
+    "prazo_inscricao": "15/12/2026 a 13/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379",
+    "url_edital": "javascript:void(0);"
+  },
+  "8243aff56030b80790304ddda8f8cc0b": {
+    "titulo": "Prefeitura de Santa Luzia",
+    "estado": "PB",
+    "vagas": "168",
+    "salario": "R$ 5.000,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "08/12/2026 a 10/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis",
+    "url_edital": "javascript:void(0);"
+  },
+  "78c9022fae882e792d8227047bcaaff1": {
+    "titulo": "Prefeitura de Ipecaetá",
+    "estado": "BA",
+    "vagas": "156",
+    "salario": "R$ 2.565,33",
+    "escolaridade": "Fundamental / Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "09/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ipecaeta-ba-abre-selecao-com-156-vagas-na-educacao",
+    "url_edital": "javascript:void(0);"
+  },
+  "ba532d87fc771b7d7b1a347d63d707ef": {
+    "titulo": "Câmara de Simões Filho",
+    "estado": "BA",
+    "vagas": "3",
+    "salario": "R$ 3.844,79",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Analista Legislativo, Auditor de Controle Interno, Assistente Legislativo",
+    "prazo_inscricao": "09/12/2026 a 14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/camara-de-simoes-filho-ba-abre-concurso-com-salarios-de-ate-3844",
+    "url_edital": "javascript:void(0);"
+  },
+  "d897ca36c689929a37e31d0aa5f3ab60": {
+    "titulo": "SME - Secretaria Municipal de Educação de Arapiraca",
+    "estado": "AL",
+    "vagas": "750",
+    "salario": "R$ 3.206,64",
+    "escolaridade": "Fundamental / Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "04/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-arapiraca-al-abre-750-vagas-imediatas",
+    "url_edital": "javascript:void(0);"
   }
 }
