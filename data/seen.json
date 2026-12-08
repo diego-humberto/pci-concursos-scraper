@@ -6994,5 +6994,82 @@
     "prazo_inscricao": "08/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
     "url_edital": "javascript:void(0);"
+  },
+  "c214746a54f97c40dcbf4d192f1926e6": {
+    "titulo": "Prefeitura de Capela",
+    "estado": "SE",
+    "vagas": "77 vagas",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "Professor",
+    "prazo_inscricao": "10/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-se-abre-processo-seletivo-para-professores-de-nivel-superior",
+    "url_edital": "javascript:void(0);"
+  },
+  "b2b6708ccaaafddb1f0de205db518163": {
+    "titulo": "UFRN - Universidade Federal do Rio Grande do Norte",
+    "estado": "RN",
+    "vagas": "36",
+    "salario": "R$ 9.532,33",
+    "escolaridade": "Superior",
+    "cargos": "professor substituto",
+    "prazo_inscricao": "11 a 23/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/ufrn-rn-abre-processo-seletivo-para-docente-com-36-vagas-e-reserva",
+    "url_edital": "javascript:void(0);"
+  },
+  "c94dea50e5ec8264ee7b11e0e6fc3f46": {
+    "titulo": "Secretaria de Educação e Esportes de Bonito",
+    "estado": "PE",
+    "vagas": "221",
+    "salario": "R$ 5.130,63",
+    "escolaridade": "Fundamental / Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "22/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes",
+    "url_edital": "javascript:void(0);"
+  },
+  "4fcf5c65771f4b94ed060fa3a2d34fe1": {
+    "titulo": "CRC - Conselho Regional de Contabilidade de Pernambuco",
+    "estado": "PE",
+    "vagas": "4",
+    "salario": "R$ 4.908,39",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "19/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
+    "url_edital": "javascript:void(0);"
+  },
+  "693825758c2240102176254859394a56": {
+    "titulo": "Prefeitura de São José dos Ramos",
+    "estado": "PB",
+    "vagas": "3 vagas",
+    "salario": "",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+    "prazo_inscricao": "18/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-ramos-pb-abre-processo-seletivo-para-agentes-de-saude-e-endemias",
+    "url_edital": "javascript:void(0);"
+  },
+  "52c884c45fff64b6b6c161666c5ddf01": {
+    "titulo": "Prefeitura de Curaçá",
+    "estado": "BA",
+    "vagas": "217",
+    "salario": "R$ 3.792,50",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "11/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curaca-ba-abre-processo-seletivo-na-educacao-com-217-vagas",
+    "url_edital": "javascript:void(0);"
+  },
+  "cedf46d2bbaef2c824f2a3dd988762fa": {
+    "titulo": "Prefeitura de Penedo",
+    "estado": "AL",
+    "vagas": "127",
+    "salario": "R$ 2.565,31",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "09 a 10/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-penedo-al-abre-selecao-para-profissionais-da-educacao-e-formacao-de-cadastro-reserva",
+    "url_edital": "javascript:void(0);"
   }
 }
