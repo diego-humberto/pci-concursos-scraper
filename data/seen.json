@@ -7104,5 +7104,38 @@
     "prazo_inscricao": "22/12/2026",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-maria-da-vitoria-ba-abre-concurso-com-100-vagas-para-professores",
     "url_edital": "javascript:void(0);"
+  },
+  "b93eb35138adbc4eb5f76dd3f079974c": {
+    "titulo": "Prefeitura de São Bento do Norte",
+    "estado": "RN",
+    "vagas": "3",
+    "salario": "R$ 3.000,00",
+    "escolaridade": "Médio / Técnico / Superior",
+    "cargos": "Técnico Agrícola, Médico Veterinário, Técnico de Segurança do Trabalho",
+    "prazo_inscricao": "14 a 15/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bento-do-norte-rn-abre-vagas-com-salarios-de-ate-3000",
+    "url_edital": "javascript:void(0);"
+  },
+  "56766b35475dfe0d0561313c1df3604b": {
+    "titulo": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+    "estado": "RN",
+    "vagas": "2",
+    "salario": "R$ 8.340,33",
+    "escolaridade": "Superior",
+    "cargos": "Professor Substituto",
+    "prazo_inscricao": "18/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340",
+    "url_edital": "javascript:void(0);"
+  },
+  "452f571269f112a45a736376cab7b02a": {
+    "titulo": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+    "estado": "BA",
+    "vagas": "2",
+    "salario": "R$ 8.340,33",
+    "escolaridade": "Superior",
+    "cargos": "Professor substituto",
+    "prazo_inscricao": "10 a 20/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca",
+    "url_edital": "javascript:void(0);"
   }
 }
