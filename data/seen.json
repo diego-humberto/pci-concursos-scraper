@@ -7203,5 +7203,49 @@
     "prazo_inscricao": "Reaberto até 11/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
     "url_edital": "javascript:void(0);"
+  },
+  "25453952cb1b61dbc37c7d2b7ca5d0a0": {
+    "titulo": "UFS - Universidade Federal de Sergipe",
+    "estado": "SE",
+    "vagas": "14",
+    "salario": "R$ 8.340,33",
+    "escolaridade": "Superior",
+    "cargos": "Professor substituto",
+    "prazo_inscricao": "20/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/ufs-se-abre-processo-seletivo-para-14-vagas-de-professor-substituto-em-cinco-campi",
+    "url_edital": "javascript:void(0);"
+  },
+  "d2ad33a5805bfb8dbcc2d3311fd12293": {
+    "titulo": "Secretaria Municipal de Educação de São José de Mipibu",
+    "estado": "RN",
+    "vagas": "178 vagas",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "professores da Educação Básica, Coordenação Pedagógica",
+    "prazo_inscricao": "15 a 16/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-mipibu-rn-abre-processo-seletivo-com-178-vagas-para-a-educacao",
+    "url_edital": "javascript:void(0);"
+  },
+  "6aeaab4f043ac45fd3a138fefda387d7": {
+    "titulo": "Prefeitura de Triunfo",
+    "estado": "PE",
+    "vagas": "11",
+    "salario": "R$ 3.500,00",
+    "escolaridade": "Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "11 a 21/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
+    "url_edital": "javascript:void(0);"
+  },
+  "21da386395262ef2226b98f537cb7a66": {
+    "titulo": "Prefeitura de Teixeira de Freitas",
+    "estado": "BA",
+    "vagas": "62 vagas",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "Diretor Escolar",
+    "prazo_inscricao": "15/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-teixeira-de-freitas-ba-abre-selecao-com-62-vagas-para-diretores-escolares",
+    "url_edital": "javascript:void(0);"
   }
 }
