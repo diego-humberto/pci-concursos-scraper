@@ -7258,5 +7258,60 @@
     "prazo_inscricao": "Reaberto até 28/12/2026",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-real-ba-reabre-concurso-com-95-vagas-para-guarda-municipal",
     "url_edital": "javascript:void(0);"
+  },
+  "63535a223ebfdb886dc3be47c9b51c70": {
+    "titulo": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+    "estado": "RN",
+    "vagas": "12",
+    "salario": "R$ 400,00",
+    "escolaridade": "Superior",
+    "cargos": "Docente bolsista, Docentes voluntários",
+    "prazo_inscricao": "14/12/2026 a 20/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-com-10-vagas-para-docentes-bolsistas-em-projeto-espacial",
+    "url_edital": "javascript:void(0);"
+  },
+  "c6d04f3f8ca14f1fd5a6b6503ea1b8c6": {
+    "titulo": "Prefeitura de Sousa",
+    "estado": "PB",
+    "vagas": "45",
+    "salario": "R$ 5.387,16",
+    "escolaridade": "Superior",
+    "cargos": "Professor da Educação Básica II",
+    "prazo_inscricao": "18/12/2026 a 14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sousa-pb-abre-concurso-publico-com-45-vagas-para-professores",
+    "url_edital": "javascript:void(0);"
+  },
+  "e814e55c071661e5997c61253cc3a515": {
+    "titulo": "SEC - Secretaria da Educação do Estado da Bahia",
+    "estado": "BA",
+    "vagas": "2795",
+    "salario": "R$ 37,50",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "22/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/sec-ba-abre-selecao-com-mais-de-14-mil-vagas-para-professores-da-rede-estadual",
+    "url_edital": "javascript:void(0);"
+  },
+  "ea086f28bfaa2c0b21cb3417cc0e7f67": {
+    "titulo": "Ufal - Universidade Federal de Alagoas",
+    "estado": "AL",
+    "vagas": "20",
+    "salario": "R$ 700,00",
+    "escolaridade": "Superior",
+    "cargos": "Instrutor",
+    "prazo_inscricao": "13/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe",
+    "url_edital": "javascript:void(0);"
+  },
+  "33e78f74955b9729541221954fc38dc0": {
+    "titulo": "Prefeitura de Canapi",
+    "estado": "AL",
+    "vagas": "134",
+    "salario": "R$ 3.493,71",
+    "escolaridade": "Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "11/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493",
+    "url_edital": "javascript:void(0);"
   }
 }
