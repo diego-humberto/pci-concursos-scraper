@@ -7390,5 +7390,60 @@
     "prazo_inscricao": "15/12/2026",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coqueiro-seco-al-abre-selecao-para-cadastro-reserva-na-educacao",
     "url_edital": "javascript:void(0);"
+  },
+  "4ad6ce65ded0873ab7c26b277b0bc023": {
+    "titulo": "Prefeitura de Arauá",
+    "estado": "SE",
+    "vagas": "395",
+    "salario": "R$ 8.000,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "23/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araua-se-abre-processo-seletivo-com-395-vagas-em-diversas-areas",
+    "url_edital": "javascript:void(0);"
+  },
+  "409c1c0cecd839f95abecebd4b4daf28": {
+    "titulo": "Prefeitura de Caraúbas",
+    "estado": "RN",
+    "vagas": "82",
+    "salario": "R$ 2.565,32",
+    "escolaridade": "Superior",
+    "cargos": "Professor, Professor Intérprete, Supervisor Escolar",
+    "prazo_inscricao": "17/12/2026 a 03/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caraubas-rn-abre-processo-seletivo-com-82-vagas-e-cadastro-de-reserva-para-professores-e-supervisores",
+    "url_edital": "javascript:void(0);"
+  },
+  "11b515dd3aedffcf6bbb4532247ab1cc": {
+    "titulo": "Secretaria Municipal de Saúde de Bonito",
+    "estado": "PE",
+    "vagas": "198",
+    "salario": "R$ 1.621,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonito-pe-abre-selecao-com-198-vagas-na-saude",
+    "url_edital": "javascript:void(0);"
+  },
+  "1d06b50fc48b6542dc0aaa1635593f27": {
+    "titulo": "Secretaria de Infraestrutura de Bonito",
+    "estado": "PE",
+    "vagas": "20",
+    "salario": "R$ 1.621,00",
+    "escolaridade": "Fundamental / Médio",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-infraestrutura-de-bonito-pe-abre-selecao-com-20-vagas",
+    "url_edital": "javascript:void(0);"
+  },
+  "2e62a3439ca04ce24faef85c5fa7f5f6": {
+    "titulo": "Prefeitura de São José de Piranhas",
+    "estado": "PB",
+    "vagas": "36",
+    "salario": "R$ 2.200,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "16/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-piranhas-pb-abre-selecao-com-36-vagas-na-saude",
+    "url_edital": "javascript:void(0);"
   }
 }
