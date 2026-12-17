@@ -7489,5 +7489,38 @@
     "prazo_inscricao": "04 a 15/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/uesc-ba-abre-processos-seletivos-com-6-vagas-para-professor-bolsista",
     "url_edital": "javascript:void(0);"
+  },
+  "12e2a6a3396dc5f35d2c61680b0e0d04": {
+    "titulo": "Prefeitura de Passa e Fica",
+    "estado": "RN",
+    "vagas": "60",
+    "salario": "R$ 3.000,00",
+    "escolaridade": "Fundamental / Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "21 a 29/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis",
+    "url_edital": "javascript:void(0);"
+  },
+  "6768e0dbe99f245f0ccb00455bf4c5ed": {
+    "titulo": "Prefeitura de Serra Talhada",
+    "estado": "PE",
+    "vagas": "Vagas até R$ 3.052,40",
+    "salario": "",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social",
+    "prazo_inscricao": "26/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
+    "url_edital": "javascript:void(0);"
+  },
+  "5d530a89d6c863e3114d24b45e8a0cad": {
+    "titulo": "UESC - Universidade Estadual de Santa Cruz",
+    "estado": "BA",
+    "vagas": "Vagas até R$ 1.850,00",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "Professor Regente",
+    "prazo_inscricao": "04 a 18/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/uesc-ba-abre-selecao-para-professores-regentes-em-curso-de-licenciatura-em-matematica-ead",
+    "url_edital": "javascript:void(0);"
   }
 }
