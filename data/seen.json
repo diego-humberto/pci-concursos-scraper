@@ -7621,5 +7621,27 @@
     "prazo_inscricao": "04/01 a 11/02/2027",
     "url": "https://www.pciconcursos.com.br/noticias/cref13-ba-abre-concurso-publico-com-salarios-de-ate-3851-em-salvador",
     "url_edital": "javascript:void(0);"
+  },
+  "177bfcc45b41d66a4aab657e30a7b793": {
+    "titulo": "Univasf - Universidade Federal do Vale do São Francisco",
+    "estado": "PE",
+    "vagas": "18",
+    "salario": "R$ 1.850,00",
+    "escolaridade": "Superior",
+    "cargos": "Professor regente",
+    "prazo_inscricao": "21/12/2026 a 10/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/univasf-pe-abre-processo-seletivo-com-18-vagas-para-professor-regente-em-diversas-areas",
+    "url_edital": "javascript:void(0);"
+  },
+  "77830cc4e17af18013fbe60f28e08267": {
+    "titulo": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+    "estado": "BA",
+    "vagas": "2",
+    "salario": "R$ 8.340,33",
+    "escolaridade": "Superior",
+    "cargos": "Professor substituto",
+    "prazo_inscricao": "23/12/2026 a 10/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa",
+    "url_edital": "javascript:void(0);"
   }
 }
