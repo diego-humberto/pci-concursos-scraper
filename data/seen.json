@@ -7808,5 +7808,49 @@
     "prazo_inscricao": "04/01 a 11/02/2027",
     "url": "https://www.pciconcursos.com.br/noticias/cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador",
     "url_edital": "javascript:void(0);"
+  },
+  "7237c7334f962bdb02463eb534ebaa13": {
+    "titulo": "PGE - Procuradoria-Geral do Estado de Pernambuco",
+    "estado": "PE",
+    "vagas": "26",
+    "salario": "R$ 1.300,00",
+    "escolaridade": "Superior",
+    "cargos": "Estagiário",
+    "prazo_inscricao": "28/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas",
+    "url_edital": "javascript:void(0);"
+  },
+  "9ef0826ccb572ce07857b5fbe8f1db2a": {
+    "titulo": "Prefeitura de Campina Grande",
+    "estado": "PB",
+    "vagas": "5",
+    "salario": "R$ 9.652,80",
+    "escolaridade": "Superior",
+    "cargos": "Procurador Municipal",
+    "prazo_inscricao": "Reaberto até 20/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-procurador-municipal",
+    "url_edital": "javascript:void(0);"
+  },
+  "3ac0e62f62405f13e490ffa8ea39f4ca": {
+    "titulo": "Prefeitura de Campina Grande",
+    "estado": "PB",
+    "vagas": "30",
+    "salario": "R$ 3.071,68",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Guarda Civil Municipal",
+    "prazo_inscricao": "Reaberto até 20/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-guarda-civil-municipal",
+    "url_edital": "javascript:void(0);"
+  },
+  "a2bf02da425eeb877c7fcb5c5ca7550e": {
+    "titulo": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+    "estado": "BA",
+    "vagas": "Vagas até R$ 50,00 por hora-aula",
+    "salario": "",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "23/12/2026 a 04/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-educacao-especial-em-remanso",
+    "url_edital": "javascript:void(0);"
   }
 }
