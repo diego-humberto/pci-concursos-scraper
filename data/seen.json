@@ -7885,5 +7885,38 @@
     "prazo_inscricao": "05/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-casinhas-pe-abre-23-vagas-para-profissionais-de-saude-de-niveis-tecnico-e-superior",
     "url_edital": "javascript:void(0);"
+  },
+  "c6035e25ee4b416c548c7ce1e8b174f3": {
+    "titulo": "Prefeitura do Paulista",
+    "estado": "PE",
+    "vagas": "100",
+    "salario": "R$ 1.800,00",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Profissional de Apoio Escolar",
+    "prazo_inscricao": "29/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar",
+    "url_edital": "javascript:void(0);"
+  },
+  "5e3b5befdb5248c04bb85797214fe49a": {
+    "titulo": "OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu",
+    "estado": "BA",
+    "vagas": "50 vagas",
+    "salario": "",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "28/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu",
+    "url_edital": "javascript:void(0);"
+  },
+  "f4f1725728e885beab2660f80bdf41ad": {
+    "titulo": "Prefeitura de São Miguel dos Milagres",
+    "estado": "AL",
+    "vagas": "231",
+    "salario": "R$ 10.000,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "23/12/2026",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-retifica-concurso-publico-para-diversos-cargos",
+    "url_edital": "javascript:void(0);"
   }
 }
