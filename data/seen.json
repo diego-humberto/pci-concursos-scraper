@@ -8116,5 +8116,49 @@
     "prazo_inscricao": "04/01 a 11/02/2027",
     "url": "https://www.pciconcursos.com.br/noticias/cref13-ba-retifica-concurso-publico-com-tres-vagas-de-nivel-superior-em-salvador",
     "url_edital": "javascript:void(0);"
+  },
+  "e2986fe82a7079cd6bad2f3df5a9b405": {
+    "titulo": "SMEB - Secretaria Municipal de Educação Básica de Ceará-Mirim",
+    "estado": "RN",
+    "vagas": "282",
+    "salario": "R$ 3.206,64",
+    "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior Incompleto / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "06 a 07/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/smeb-de-ceara-mirim-rn-abre-selecao-com-282-vagas-e-salarios-de-ate-3206",
+    "url_edital": "javascript:void(0);"
+  },
+  "d6879cc251b778ced7755aedd76a9e89": {
+    "titulo": "Prefeitura do Paulista",
+    "estado": "PE",
+    "vagas": "100",
+    "salario": "R$ 1.800,00",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Profissional de Apoio Escolar",
+    "prazo_inscricao": "Prorrogado até 03/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-prorroga-inscricoes-de-selecao-com-100-vagas-para-apoio-escolar",
+    "url_edital": "javascript:void(0);"
+  },
+  "36e669c4651eaed24b96787067174e47": {
+    "titulo": "Câmara de Timbaúba",
+    "estado": "PE",
+    "vagas": "5",
+    "salario": "R$ 3.000,00",
+    "escolaridade": "Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "26/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/camara-de-timbauba-pe-abre-concurso-publico-com-salarios-de-ate-3000",
+    "url_edital": "javascript:void(0);"
+  },
+  "0232a6a2d4d2eeeb795469c70bfa7f21": {
+    "titulo": "Prefeitura de Salvador",
+    "estado": "BA",
+    "vagas": "78",
+    "salario": "R$ 20,12",
+    "escolaridade": "Ensino Médio",
+    "cargos": "Educador Social",
+    "prazo_inscricao": "08 a 11/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salvador-ba-abre-selecao-com-78-vagas-para-educador-social-no-carnaval",
+    "url_edital": "javascript:void(0);"
   }
 }
