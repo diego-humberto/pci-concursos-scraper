@@ -8160,5 +8160,38 @@
     "prazo_inscricao": "08 a 11/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salvador-ba-abre-selecao-com-78-vagas-para-educador-social-no-carnaval",
     "url_edital": "javascript:void(0);"
+  },
+  "3c7a2a83d3a674659e2c6dceae691b55": {
+    "titulo": "Prefeitura de Carnaíba",
+    "estado": "PE",
+    "vagas": "90",
+    "salario": "R$ 5.130,63",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Professor",
+    "prazo_inscricao": "10/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carnaiba-pe-abre-selecao-com-90-vagas-para-professores",
+    "url_edital": "javascript:void(0);"
+  },
+  "d80659d744c30ba22f69c75b3571ce22": {
+    "titulo": "Prefeitura de Itapororoca",
+    "estado": "PB",
+    "vagas": "Vagas até R$ 4.046,60",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "Professor Pedagogo, Professor de Sala de Recursos Multifuncionais, Professor do Ensino Fundamental",
+    "prazo_inscricao": "04/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapororoca-pb-abre-processo-seletivo-para-professores-com-salario-de-4046",
+    "url_edital": "javascript:void(0);"
+  },
+  "fa57779c08c9f185ea1be0e13e3b64a6": {
+    "titulo": "Prefeitura de Itaporanga",
+    "estado": "PB",
+    "vagas": "47 vagas",
+    "salario": "",
+    "escolaridade": "Superior",
+    "cargos": "Professor",
+    "prazo_inscricao": "06 a 12/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaporanga-pb-abre-selecao-com-47-vagas-para-professores",
+    "url_edital": "javascript:void(0);"
   }
 }
