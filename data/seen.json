@@ -8259,5 +8259,60 @@
     "prazo_inscricao": "Reaberto até 03/01/2027",
     "url": "https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-reabre-inscricoes-de-concurso-publico-com-sete-vagas",
     "url_edital": "javascript:void(0);"
+  },
+  "6c34e92f76c1cc3666fc72c08b0dbe17": {
+    "titulo": "Câmara de Maxaranguape",
+    "estado": "RN",
+    "vagas": "6",
+    "salario": "R$ 2.800,00",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Agente Legislativo, Controlador Interno",
+    "prazo_inscricao": "Reaberto até 15/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-reabre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
+    "url_edital": "javascript:void(0);"
+  },
+  "e16756c462a14d44d09e2c5221c239df": {
+    "titulo": "Secretaria de Educação do Recife",
+    "estado": "PE",
+    "vagas": "300",
+    "salario": "R$ 2.180,56",
+    "escolaridade": "Magistério / Superior",
+    "cargos": "Auxiliar de Desenvolvimento Infantil",
+    "prazo_inscricao": "04 a 19/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxiliar-de-desenvolvimento-infantil",
+    "url_edital": "javascript:void(0);"
+  },
+  "6e11dc6258d50ef15d6bb2fbe8e92647": {
+    "titulo": "Prefeitura de Gurjão",
+    "estado": "PB",
+    "vagas": "42",
+    "salario": "R$ 6.400,00",
+    "escolaridade": "Fundamental / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "07/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+    "url_edital": "javascript:void(0);"
+  },
+  "9d16edded25abe233f4db06f06f6beaf": {
+    "titulo": "Prefeitura de Jiquiriçá",
+    "estado": "BA",
+    "vagas": "10",
+    "salario": "R$ 1.743,00",
+    "escolaridade": "Médio / Técnico",
+    "cargos": "Técnico de Enfermagem, Condutor de Veículo do SAMU",
+    "prazo_inscricao": "04 a 14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-o-samu-com-10-vagas-imediatas",
+    "url_edital": "javascript:void(0);"
+  },
+  "8d4255f94102b82477ba60c6c35bb685": {
+    "titulo": "Prefeitura de Jiquiriçá",
+    "estado": "BA",
+    "vagas": "27",
+    "salario": "R$ 2.565,31",
+    "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "04 a 14/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva",
+    "url_edital": "javascript:void(0);"
   }
 }
