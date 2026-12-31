@@ -8204,5 +8204,38 @@
     "prazo_inscricao": "07/01 a 07/02/2027",
     "url": "https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-republica-edital-de-concurso-publico-com-11-vagas",
     "url_edital": "javascript:void(0);"
+  },
+  "dfd12a30b85efae8e9d0a284047939cb": {
+    "titulo": "Câmara de Afonso Bezerra",
+    "estado": "RN",
+    "vagas": "11",
+    "salario": "R$ 2.500,00",
+    "escolaridade": "Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "04/01 a 04/02/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+    "url_edital": "javascript:void(0);"
+  },
+  "1f10050f66a284898a6d495b19082f24": {
+    "titulo": "Prefeitura de São Francisco",
+    "estado": "PB",
+    "vagas": "Cadastro reserva até R$ 2.540,92",
+    "salario": "",
+    "escolaridade": "Fundamental / Médio / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "07 a 08/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-pb-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos",
+    "url_edital": "javascript:void(0);"
+  },
+  "4534cbde8ba1973746365fc0341e3b34": {
+    "titulo": "Prefeitura de Palmeira dos Índios",
+    "estado": "AL",
+    "vagas": "540",
+    "salario": "R$ 2.565,32",
+    "escolaridade": "Fundamental / Médio / Magistério / Superior",
+    "cargos": "Vários Cargos",
+    "prazo_inscricao": "06 a 07/01/2027",
+    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-dos-indios-al-abre-540-vagas-para-a-educacao",
+    "url_edital": "javascript:void(0);"
   }
 }
